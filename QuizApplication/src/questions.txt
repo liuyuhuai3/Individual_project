@@ -1,0 +1,131 @@
+{
+    "quizTitle": "Creational Design Patterns Quiz",
+    "topic": "Creational Design Patterns",
+    "studentID":"1155238694",
+    "questions": [
+        {
+            "id": 1,
+            "questionText": "What is the main purpose of the Factory Method pattern, and how does it promote loose coupling?",
+            "options": [
+                "A. It centralizes all object creation in a single class to simplify code.",
+                "B. It allows subclasses to decide which object to create, reducing dependency on concrete classes.",
+                "C. It automatically manages object lifecycles and garbage collection.",
+                "D. It creates multiple instances of the same object to improve performance."
+            ],
+            "correctOptionIndex": 1,
+            "Explanation":"The Factory Method pattern defines an interface for creating objects but lets subclasses decide which concrete class to instantiate.This promotes loose coupling because the code depends only on the abstract product type, not on specific implementations."
+        },
+        {
+            "id": 2,
+            "questionText": "In what scenario would you choose the Abstract Factory pattern over the Factory Method pattern?",
+            "options": [
+                "A. When you want to restrict the system to use only one concrete product.",
+                "B. When you need to create families of related products that must be used together.",
+                "C. By using inheritance to restrict instantiation; commonly used for user interface components.",
+                "D. By utilizing multithreading to control access; commonly used for caching mechanisms."
+            ],
+            "correctOptionIndex": 1,
+            "Explanation":"The Singleton pattern uses a static variable to hold the single instance of the class and a private constructor to prevent other classes from instantiating it."
+        },
+        {
+        "id": 3,
+        "questionText": "How does the Singleton pattern ensure that only one instance of a class exists, and what mechanisms are used to prevent multiple instantiations?",
+        "options": [
+            "A. By using interface inheritance and dependency injection.",
+            "B. By making the constructor public and creating instances only when necessary.",
+            "C. By making the constructor private and providing a static method to return the single instance.",
+            "D. By creating a new instance on every call but caching the old one for comparison."
+        ],
+        "correctOptionIndex": 2,
+        "Explanation": "A Singleton restricts instance creation by having a private constructor to prevent external instantiation, a static instance reference to store the single allowed object, and a static getter method to provide global access. Additional mechanisms include synchronized access, double-checked locking, and static initialization."
+        },
+        {
+        "id": 4,
+        "questionText": "What kind of problems does the Builder pattern solve when constructing complex objects?",
+        "options": [
+            "A. It prevents the creation of objects with too many subclasses by merging them.",
+            "B. It reduces the number of parameters by forcing the object to have default values.",
+            "C. It separates object construction from representation, making it easier to build complex objects step-by-step.",
+            "D. It automatically optimizes the memory usage of newly created objects."
+        ],
+        "correctOptionIndex": 2,
+        "Explanation": "The Builder pattern separates how an object is built from how it is represented. It is used when an object has many optional parameters, complex construction logic, or multiple possible representations such as text, JSON, or HTML."
+        },
+         {
+        "id": 5,
+        "title": "Prototype Pattern",
+        "question": "How does the Prototype pattern reduce object creation cost, and when is cloning more efficient than instantiation?",
+        "options": {
+        "A": "By sharing one instance globally to avoid repeated creation.",
+        "B": "By cloning an existing object when creating new instances is expensive or complex.",
+        "C": "By automatically choosing the best constructor based on system load.",
+        "D": "By creating all objects at program start to eliminate runtime creation overhead."
+        },
+        "correctAnswer": "B",
+        "explanation": "The Prototype pattern works by cloning a pre-existing object instead of instantiating from scratch. Cloning is more efficient when object initialization is expensive or when many similar objects are needed with slight variations."
+    },
+    {
+        "id": 6,
+        "title": "Comparing Factory Method & Abstract Factory",
+        "question": "What is the key difference between Factory Method and Abstract Factory in terms of object creation responsibility?",
+        "options": {
+        "A": "Factory Method creates product families, while Abstract Factory creates individual products.",
+        "B": "Factory Method delegates creation to subclasses, while Abstract Factory creates related product families.",
+        "C": "Abstract Factory relies on reflection to create products, while Factory Method does not.",
+        "D": "Abstract Factory allows only one concrete product, while Factory Method creates many."
+        },
+        "correctAnswer": "B",
+        "explanation": "Factory Method delegates the creation of a single product type to subclasses, while Abstract Factory provides interfaces for creating families of related products."
+    },
+    {
+        "id": 7,
+        "title": "Singleton Problems",
+        "question": "What are the main drawbacks of the Singleton pattern, and in what cases might it lead to hidden dependencies?",
+        "options": {
+        "A": "It increases memory usage by creating too many instances.",
+        "B": "It allows uncontrolled creation of multiple objects.",
+        "C": "It acts like a global variable, making dependencies implicit and hard to test.",
+        "D": "It forces all classes in the system to follow the same interface."
+        },
+        "correctAnswer": "C",
+        "explanation": "Singleton behaves like a global variable, causing hidden dependencies and making unit testing difficult due to tight coupling and lack of dependency injection."
+    },
+    {
+        "id": 8,
+        "title": "Builder vs. Factory",
+        "question": "When building an object step-by-step, why might the Builder pattern be preferable to using multiple factory methods?",
+        "options": {
+        "A": "Because Builder automatically analyzes user requirements and generates objects dynamically.",
+        "B": "Because Builder provides incremental and customizable object construction, while factories only create objects in one step.",
+        "C": "Because Builder requires fewer classes than a factory approach.",
+        "D": "Because Builder guarantees thread safety by default."
+        },
+        "correctAnswer": "B",
+        "explanation": "Builder supports step-by-step construction of objects and provides a clear, customizable API. Factory methods only create objects in a single step and cannot express multistep construction as effectively."
+    },
+    {
+        "id": 9,
+        "questionText": "Why is the Prototype pattern useful in scenarios involving expensive initialization operations?",
+        "options": [
+            "A. Because it eliminates the need for constructors altogether.",
+            "B. Because it allows objects to be cloned instead of re-running costly initialization logic.",
+            "C. Because it forces all objects to share the same initialization parameters.",
+            "D. Because it only works with lightweight objects that require minimal setup."
+        ],
+        "correctOptionIndex": 2,
+        "Explanation": "Prototype is useful when object initialization is expensive, such as heavy computation, slow resource access, or complex configuration. Cloning an existing prototype avoids repeating costly initialization and improves performance."
+    },
+    {
+    "id": 10,
+    "questionText": "What techniques are commonly used to make a Singleton implementation thread-safe in a multithreaded environment?",
+    "options": [
+        "A. Using deep cloning to ensure only one instance is created.",
+        "B. Locking the class so no other classes can access it.",
+        "C. Using synchronized access, double-checked locking, or static initialization.",
+        "D. Creating multiple instances and selecting the correct one at runtime."
+    ],
+    "correctOptionIndex": 3,
+    "Explanation": "Thread-safe Singleton implementations commonly use synchronized access, double-checked locking, eager static initialization, or static inner class holder patterns. These techniques prevent race conditions during instance creation."
+    }
+    ]
+}
