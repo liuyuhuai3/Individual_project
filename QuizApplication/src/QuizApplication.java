@@ -1,7 +1,6 @@
 /*
- * Student Name: Liu xiaoni
- * Student ID: 1155238694
- * 
+ * Student Name: 
+ * Student ID: 
  * Declaration for Academic Honesty
  * 
  * I declare that: (i) the assignment here submitted is original except for source material 

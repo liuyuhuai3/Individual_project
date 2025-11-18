@@ -159,13 +159,6 @@ id,questionText,optionA,optionB,optionC,optionD,correctOptionIndex,explanation
 - Options background: Light green (#F0FFF0)
 - Option text: Dark green (#006400)
 
-## Author
-
-**Liu Xiaoni**
-Student ID: 1155238694
-Course: IEMS5731 (2025-26)
-Institution: The Chinese University of Hong Kong
-
 ## Academic Honesty Declaration
 
 This project is submitted as an individual project with adherence to academic integrity policies. All external references and AI tool usage have been documented as required by course guidelines.
